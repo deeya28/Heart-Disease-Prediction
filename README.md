@@ -126,6 +126,12 @@ Python · pandas · NumPy · scikit-learn · MLflow · Optuna · FastAPI · Stre
 
 ---
 
-## 👩‍💻 Author
+## 👥 Team
 
-Diya · [@deeya28](https://github.com/deeya28)
+| Name | GitHub | Role |
+|---|---|---|
+| Diya | [@deeya28](https://github.com/deeya28) | EDA, visualization, data cleaning, model deployment |
+| Jamine Khadka | [@jasmine-hub0](https://github.com/jasmine-hub0) | Feature engineering, modeling, model comparison |
+| Aayushma Sapkota | [@AayushmaS123](https://github.com/AayushmaS123) | Experiment tracking (MLflow), hyperparameter tuning (Optuna), final testing |
+
+**Mentor:** Bhupin Baral
